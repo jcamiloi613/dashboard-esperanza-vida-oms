@@ -24,3 +24,19 @@ Para ejecutar este proyecto en un entorno local:
    ```bash
    git clone [https://github.com/jcamiloi613/dashboard-esperanza-vida-oms.git](https://github.com/jcamiloi613/dashboard-esperanza-vida-oms.git)
    cd dashboard-esperanza-vida-oms
+   ```
+2. Instalar las dependencias requeridas:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Ejecutar la aplicación de Streamlit:
+   ```bash
+   streamlit run app.py
+   ```
+4. Abrir el navegador en `http://localhost:8501`.
+
+---
+**Autor:** Juan Camilo Idárraga Henao  
+**Curso:** Programación para el análisis de datos (203008069) — Grupo 14  
+**Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)  
+**Fecha:** 06 diciembre de 2026
