@@ -6,7 +6,7 @@ Este proyecto presenta un dashboard interactivo desarrollado en Python y Streaml
 Se utilizó el conjunto de datos **Life Expectancy Data (OMS)**, compuesto por 2.938 registros anuales de 193 países entre los años 2000 y 2015. Este dataset fue seleccionado porque permite evaluar de forma integral cómo factores sociales —como los años de escolaridad, las coberturas de vacunación y el nivel de desarrollo económico— se asocian con la longevidad de las poblaciones a nivel mundial.
 
 ## Enlace al dashboard publicado
-* **Aplicación interactiva:** [Pendiente: pegar aquí la URL de Streamlit Community Cloud]
+* **Aplicación interactiva:** [https://dashboard-esperanza-vida-oms-ad4bkokab3mi3hmov9pqgx.streamlit.app/](https://dashboard-esperanza-vida-oms-ad4bkokab3mi3hmov9pqgx.streamlit.app/)
 
 ## Captura de pantalla del dashboard
 ![Vista general del dashboard](dashboard.png)
@@ -20,7 +20,7 @@ Se utilizó el conjunto de datos **Life Expectancy Data (OMS)**, compuesto por 2
 ## Instrucciones de instalación y ejecución local
 Para ejecutar este proyecto en un entorno local:
 
-1. Clonar o descargar este repositorio en su equipo:
+1. Clonar este repositorio en su equipo:
    ```bash
-   git clone <URL_DE_TU_REPOSITORIO_GITHUB>
-   cd <NOMBRE_DEL_REPOSITORIO>
+   git clone [https://github.com/jcamiloi613/dashboard-esperanza-vida-oms.git](https://github.com/jcamiloi613/dashboard-esperanza-vida-oms.git)
+   cd dashboard-esperanza-vida-oms
